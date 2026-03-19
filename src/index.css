@@ -1,0 +1,99 @@
+body, #root {
+  background: linear-gradient(135deg, #2b2530 0%, #443a4a 70%, #5e5567 100%);
+  color: #d3c9d9; 
+  min-height: 100vh;
+  padding: 0;
+  margin: 0;
+  font-family: system-ui, 'Segoe UI', Roboto, sans-serif;
+}
+
+.container {
+  background-color: #4a3f55;  
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(70, 55, 75, 0.35); 
+}
+
+#flower {
+  width: 100%;          
+  object-fit: cover;    
+  display: block;
+  overflow: hidden;
+
+}
+
+#a {
+  background-color: #4a3f55;
+  padding: 50px;
+  margin: 50px;
+  align-items: start;
+  border-radius: 12px;
+}
+
+.ant-input,
+.ant-input-number,
+.ant-picker,
+.ant-select-selector,
+.ant-input-textarea {
+  background-color: #5e5168 !important; 
+  color: #d3c9d9 !important;
+  border: 1px solid #7a6e8a !important; 
+}
+
+.ant-input:focus,
+.ant-input-number:focus,
+.ant-picker:focus {
+  border-color: #b27fcc !important;
+  box-shadow: 0 0 8px #b27fcc88;
+}
+
+.ant-btn-primary {
+  background-color: #744c89 !important;
+  border: none;
+  box-shadow: 0 0 12px #b27fcc88;
+}
+.ant-btn-primary:hover {
+  background-color: #9672b8 !important;
+  box-shadow: 0 0 16px #9672b888;
+}
+
+.ant-btn-default {
+  background-color: #4a3f55;
+  color: #d3c9d9;
+  border: 1px solid #7a6e8a;
+}
+.ant-btn-default:hover {
+  border-color: #b27fcc;
+  color: #b27fcc;
+}
+
+h1 {
+  color: #b27fcc;
+  text-align: center;
+  text-shadow: 0 0 8px #b27fcc88, 0 0 16px #b27fcc55;
+  margin-bottom: 0
+}
+h2{
+  color:#d3c9d9;
+  text-align: center;
+  text-shadow: 0 0 8px #b27fcc88, 0 0 16px #b27fcc55;
+  margin-top: 0;
+}
+
+h3 {
+  text-align: justify;
+
+}
+#title{
+  align-items: center;
+  width: 20%;
+  height: 8%;
+  border-radius: 12px;
+  object-fit: cover;    
+  display: block;
+  overflow: hidden;
+}
+
+.ant-radio-wrapper,
+.ant-switch {
+  color: #d3c9d9;
+}
